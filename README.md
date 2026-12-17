@@ -15,7 +15,7 @@ Meu objetivo é desenvolver soluções tecnológicas que unam infraestrutura, au
 
 - 💻 Mais de 8 anos de experiência em Tecnologia da Informação.
 - 🎓 Ciência da Computação.
-- 🤖 Pós-graduação em Inteligência Artificial – SENAC.
+- 🤖 Pós-graduada em Inteligência Artificial – SENAC.
 - 🔧 Experiência com suporte técnico N1/N2 e infraestrutura.
 - ☁️ Conhecimentos em ambientes Microsoft e Cloud.
 - 🚀 Desenvolvendo projetos de automação e IA.
@@ -46,7 +46,6 @@ Meu objetivo é desenvolver soluções tecnológicas que unam infraestrutura, au
 
 | Projeto | Objetivo |
 |---|---|
-| IT Support Toolkit | Ferramentas e scripts para suporte técnico |
 | EducAI | Assistente inteligente educacional |
 | Mecânica Inteligente | Sistema de gestão para oficinas |
 | Smart Audio AI | Automação e integração de dispositivos |
@@ -55,7 +54,7 @@ Meu objetivo é desenvolver soluções tecnológicas que unam infraestrutura, au
 
 ## 📚 Atualmente estudando
 
-- Inteligência Artificial aplicada a negócios.
+- Inteligência Artificial.
 - Desenvolvimento de agentes inteligentes.
 - Automação com Python e n8n.
 - Arquitetura de soluções tecnológicas.
